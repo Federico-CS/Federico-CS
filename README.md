@@ -27,4 +27,9 @@ Find my first finished detection here: [Kerberos Password Spray](https://github.
 Kerberoasting detection, long term continuous CTI training
 
 
+
+
+
+
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/federico-p-1b00723a5/)
