@@ -5,7 +5,7 @@ Building my foundation through learning SOC strategies and techniques, my long t
 
 ## Featured project - AD Detection Lab
 My main project, a homelab where I build and validate detections in Splunk and convert them to Sigma with a complete end-to-end chain.
-Find my first finished detection here: [Kerberos Password Spray](https://github.com/Federico-CS/password-spray-detection)
+Find my detection lab here: [AD detection lab](https://github.com/Federico-CS/AD-detection-lab)
 
 ## Tech & Skills
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
